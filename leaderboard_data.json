@@ -14,9 +14,9 @@
       "totalEtb": 0,
       "donorCount": 0,
       "txCount": 0,
-      "periodStartMs": 1795813200000,
-      "nextResetMs": 1795899600000,
-      "dateKey": "2026-11-28"
+      "periodStartMs": 1795899600000,
+      "nextResetMs": 1795986000000,
+      "dateKey": "2026-11-29"
     },
     "weekly": {
       "items": [
@@ -455,5 +455,5 @@
     "donorCountUsd": 0,
     "genuineTxCount": 20
   },
-  "timestamp": "2026-11-28T17:26:04.943Z"
+  "timestamp": "2026-11-29T17:27:25.137Z"
 }

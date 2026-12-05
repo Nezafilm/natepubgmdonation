@@ -14,9 +14,9 @@
       "totalEtb": 0,
       "donorCount": 0,
       "txCount": 0,
-      "periodStartMs": 1796331600000,
-      "nextResetMs": 1796418000000,
-      "dateKey": "2026-12-04"
+      "periodStartMs": 1796418000000,
+      "nextResetMs": 1796504400000,
+      "dateKey": "2026-12-05"
     },
     "weekly": {
       "items": [
@@ -44,6 +44,17 @@
         },
         {
           "rank": 3,
+          "name": "Petros Mulugeta",
+          "isAnonymous": false,
+          "totalAmount": 500,
+          "formattedAmount": "500",
+          "currency": "ETB",
+          "count": 1,
+          "latestNote": "",
+          "lastDonation": "2026-12-04T17:56:02.043Z"
+        },
+        {
+          "rank": 4,
           "name": "Firaol Mohammed",
           "isAnonymous": false,
           "totalAmount": 500,
@@ -54,7 +65,7 @@
           "lastDonation": "2026-12-02T19:54:57.511Z"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "Abeni",
           "isAnonymous": false,
           "totalAmount": 50,
@@ -65,7 +76,7 @@
           "lastDonation": "2026-12-03T19:05:01.452Z"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Kaleab keco",
           "isAnonymous": false,
           "totalAmount": 25,
@@ -76,7 +87,7 @@
           "lastDonation": "2026-12-03T19:13:20.593Z"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Abenezer Tefera",
           "isAnonymous": false,
           "totalAmount": 25,
@@ -85,11 +96,44 @@
           "count": 1,
           "latestNote": "",
           "lastDonation": "2026-12-03T18:59:51.894Z"
+        },
+        {
+          "rank": 8,
+          "name": "Nate prime back",
+          "isAnonymous": false,
+          "totalAmount": 5,
+          "formattedAmount": "5",
+          "currency": "ETB",
+          "count": 1,
+          "latestNote": "",
+          "lastDonation": "2026-12-04T20:55:51.678Z"
+        },
+        {
+          "rank": 9,
+          "name": "Eyerusalem Girma",
+          "isAnonymous": false,
+          "totalAmount": 2,
+          "formattedAmount": "2",
+          "currency": "ETB",
+          "count": 1,
+          "latestNote": "",
+          "lastDonation": "2026-12-04T20:59:43.133Z"
+        },
+        {
+          "rank": 10,
+          "name": "RAIZO",
+          "isAnonymous": false,
+          "totalAmount": 1,
+          "formattedAmount": "1",
+          "currency": "ETB",
+          "count": 1,
+          "latestNote": "",
+          "lastDonation": "2026-12-04T20:58:03.900Z"
         }
       ],
-      "totalEtb": 9525,
-      "donorCount": 6,
-      "txCount": 11,
+      "totalEtb": 10033,
+      "donorCount": 10,
+      "txCount": 15,
       "periodStartMs": 1795986000000,
       "autoPeriodStartMs": 1795986000000,
       "nextResetMs": 1796590800000,
@@ -155,6 +199,17 @@
         },
         {
           "rank": 6,
+          "name": "Petros Mulugeta",
+          "isAnonymous": false,
+          "totalAmount": 500,
+          "formattedAmount": "500",
+          "currency": "ETB",
+          "count": 1,
+          "latestNote": "",
+          "lastDonation": "2026-12-04T17:56:02.043Z"
+        },
+        {
+          "rank": 7,
           "name": "Firaol Mohammed",
           "isAnonymous": false,
           "totalAmount": 500,
@@ -165,7 +220,7 @@
           "lastDonation": "2026-12-02T19:54:57.511Z"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Silaw",
           "isAnonymous": false,
           "totalAmount": 250,
@@ -176,7 +231,7 @@
           "lastDonation": "2026-11-23T18:21:14.146Z"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "Khalid GUNNERS",
           "isAnonymous": false,
           "totalAmount": 100,
@@ -187,7 +242,7 @@
           "lastDonation": "2026-11-11T17:29:18.998Z"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "Israel Alem",
           "isAnonymous": false,
           "totalAmount": 100,
@@ -198,7 +253,7 @@
           "lastDonation": "2026-11-10T19:04:04.717Z"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "RUBEM",
           "isAnonymous": false,
           "totalAmount": 100,
@@ -209,7 +264,7 @@
           "lastDonation": "2026-11-09T17:32:21.122Z"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "Abeni",
           "isAnonymous": false,
           "totalAmount": 50,
@@ -220,7 +275,7 @@
           "lastDonation": "2026-12-03T19:05:01.452Z"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Kaleab keco",
           "isAnonymous": false,
           "totalAmount": 25,
@@ -231,7 +286,7 @@
           "lastDonation": "2026-12-03T19:13:20.593Z"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Abenezer Tefera",
           "isAnonymous": false,
           "totalAmount": 25,
@@ -242,7 +297,7 @@
           "lastDonation": "2026-12-03T18:59:51.894Z"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Bela",
           "isAnonymous": false,
           "totalAmount": 25,
@@ -253,7 +308,18 @@
           "lastDonation": "2026-11-10T17:09:19.247Z"
         },
         {
-          "rank": 15,
+          "rank": 16,
+          "name": "Nate prime back",
+          "isAnonymous": false,
+          "totalAmount": 5,
+          "formattedAmount": "5",
+          "currency": "ETB",
+          "count": 1,
+          "latestNote": "",
+          "lastDonation": "2026-12-04T20:55:51.678Z"
+        },
+        {
+          "rank": 17,
           "name": "ሉሲያን ብድት",
           "isAnonymous": false,
           "totalAmount": 5,
@@ -264,7 +330,7 @@
           "lastDonation": "2026-11-19T16:13:35.023Z"
         },
         {
-          "rank": 16,
+          "rank": 18,
           "name": "Lucia baby",
           "isAnonymous": false,
           "totalAmount": 5,
@@ -275,7 +341,7 @@
           "lastDonation": "2026-11-19T16:09:45.258Z"
         },
         {
-          "rank": 17,
+          "rank": 19,
           "name": "Xhunter ye nate",
           "isAnonymous": false,
           "totalAmount": 5,
@@ -286,7 +352,18 @@
           "lastDonation": "2026-11-09T16:43:38.162Z"
         },
         {
-          "rank": 18,
+          "rank": 20,
+          "name": "Eyerusalem Girma",
+          "isAnonymous": false,
+          "totalAmount": 2,
+          "formattedAmount": "2",
+          "currency": "ETB",
+          "count": 1,
+          "latestNote": "",
+          "lastDonation": "2026-12-04T20:59:43.133Z"
+        },
+        {
+          "rank": 21,
           "name": "Kaleab Abusha",
           "isAnonymous": false,
           "totalAmount": 2,
@@ -295,11 +372,22 @@
           "count": 1,
           "latestNote": "",
           "lastDonation": "2026-11-25T18:32:01.212Z"
+        },
+        {
+          "rank": 22,
+          "name": "RAIZO",
+          "isAnonymous": false,
+          "totalAmount": 1,
+          "formattedAmount": "1",
+          "currency": "ETB",
+          "count": 1,
+          "latestNote": "",
+          "lastDonation": "2026-12-04T20:58:03.900Z"
         }
       ],
-      "totalEtb": 17417,
-      "donorCount": 18,
-      "txCount": 31
+      "totalEtb": 17925,
+      "donorCount": 22,
+      "txCount": 35
     }
   },
   "daily": [],
@@ -328,6 +416,17 @@
     },
     {
       "rank": 3,
+      "name": "Petros Mulugeta",
+      "isAnonymous": false,
+      "totalAmount": 500,
+      "formattedAmount": "500",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T17:56:02.043Z"
+    },
+    {
+      "rank": 4,
       "name": "Firaol Mohammed",
       "isAnonymous": false,
       "totalAmount": 500,
@@ -338,7 +437,7 @@
       "lastDonation": "2026-12-02T19:54:57.511Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "Abeni",
       "isAnonymous": false,
       "totalAmount": 50,
@@ -349,7 +448,7 @@
       "lastDonation": "2026-12-03T19:05:01.452Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Kaleab keco",
       "isAnonymous": false,
       "totalAmount": 25,
@@ -360,7 +459,7 @@
       "lastDonation": "2026-12-03T19:13:20.593Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Abenezer Tefera",
       "isAnonymous": false,
       "totalAmount": 25,
@@ -369,6 +468,39 @@
       "count": 1,
       "latestNote": "",
       "lastDonation": "2026-12-03T18:59:51.894Z"
+    },
+    {
+      "rank": 8,
+      "name": "Nate prime back",
+      "isAnonymous": false,
+      "totalAmount": 5,
+      "formattedAmount": "5",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T20:55:51.678Z"
+    },
+    {
+      "rank": 9,
+      "name": "Eyerusalem Girma",
+      "isAnonymous": false,
+      "totalAmount": 2,
+      "formattedAmount": "2",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T20:59:43.133Z"
+    },
+    {
+      "rank": 10,
+      "name": "RAIZO",
+      "isAnonymous": false,
+      "totalAmount": 1,
+      "formattedAmount": "1",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T20:58:03.900Z"
     }
   ],
   "alltime": [
@@ -429,6 +561,17 @@
     },
     {
       "rank": 6,
+      "name": "Petros Mulugeta",
+      "isAnonymous": false,
+      "totalAmount": 500,
+      "formattedAmount": "500",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T17:56:02.043Z"
+    },
+    {
+      "rank": 7,
       "name": "Firaol Mohammed",
       "isAnonymous": false,
       "totalAmount": 500,
@@ -439,7 +582,7 @@
       "lastDonation": "2026-12-02T19:54:57.511Z"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Silaw",
       "isAnonymous": false,
       "totalAmount": 250,
@@ -450,7 +593,7 @@
       "lastDonation": "2026-11-23T18:21:14.146Z"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Khalid GUNNERS",
       "isAnonymous": false,
       "totalAmount": 100,
@@ -461,7 +604,7 @@
       "lastDonation": "2026-11-11T17:29:18.998Z"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Israel Alem",
       "isAnonymous": false,
       "totalAmount": 100,
@@ -472,7 +615,7 @@
       "lastDonation": "2026-11-10T19:04:04.717Z"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "RUBEM",
       "isAnonymous": false,
       "totalAmount": 100,
@@ -483,7 +626,7 @@
       "lastDonation": "2026-11-09T17:32:21.122Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Abeni",
       "isAnonymous": false,
       "totalAmount": 50,
@@ -494,7 +637,7 @@
       "lastDonation": "2026-12-03T19:05:01.452Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Kaleab keco",
       "isAnonymous": false,
       "totalAmount": 25,
@@ -505,7 +648,7 @@
       "lastDonation": "2026-12-03T19:13:20.593Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Abenezer Tefera",
       "isAnonymous": false,
       "totalAmount": 25,
@@ -516,7 +659,7 @@
       "lastDonation": "2026-12-03T18:59:51.894Z"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Bela",
       "isAnonymous": false,
       "totalAmount": 25,
@@ -527,7 +670,18 @@
       "lastDonation": "2026-11-10T17:09:19.247Z"
     },
     {
-      "rank": 15,
+      "rank": 16,
+      "name": "Nate prime back",
+      "isAnonymous": false,
+      "totalAmount": 5,
+      "formattedAmount": "5",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T20:55:51.678Z"
+    },
+    {
+      "rank": 17,
       "name": "ሉሲያን ብድት",
       "isAnonymous": false,
       "totalAmount": 5,
@@ -538,7 +692,7 @@
       "lastDonation": "2026-11-19T16:13:35.023Z"
     },
     {
-      "rank": 16,
+      "rank": 18,
       "name": "Lucia baby",
       "isAnonymous": false,
       "totalAmount": 5,
@@ -549,7 +703,7 @@
       "lastDonation": "2026-11-19T16:09:45.258Z"
     },
     {
-      "rank": 17,
+      "rank": 19,
       "name": "Xhunter ye nate",
       "isAnonymous": false,
       "totalAmount": 5,
@@ -560,7 +714,18 @@
       "lastDonation": "2026-11-09T16:43:38.162Z"
     },
     {
-      "rank": 18,
+      "rank": 20,
+      "name": "Eyerusalem Girma",
+      "isAnonymous": false,
+      "totalAmount": 2,
+      "formattedAmount": "2",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T20:59:43.133Z"
+    },
+    {
+      "rank": 21,
       "name": "Kaleab Abusha",
       "isAnonymous": false,
       "totalAmount": 2,
@@ -569,6 +734,17 @@
       "count": 1,
       "latestNote": "",
       "lastDonation": "2026-11-25T18:32:01.212Z"
+    },
+    {
+      "rank": 22,
+      "name": "RAIZO",
+      "isAnonymous": false,
+      "totalAmount": 1,
+      "formattedAmount": "1",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T20:58:03.900Z"
     }
   ],
   "etb": [
@@ -596,6 +772,17 @@
     },
     {
       "rank": 3,
+      "name": "Petros Mulugeta",
+      "isAnonymous": false,
+      "totalAmount": 500,
+      "formattedAmount": "500",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T17:56:02.043Z"
+    },
+    {
+      "rank": 4,
       "name": "Firaol Mohammed",
       "isAnonymous": false,
       "totalAmount": 500,
@@ -606,7 +793,7 @@
       "lastDonation": "2026-12-02T19:54:57.511Z"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "Abeni",
       "isAnonymous": false,
       "totalAmount": 50,
@@ -617,7 +804,7 @@
       "lastDonation": "2026-12-03T19:05:01.452Z"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Kaleab keco",
       "isAnonymous": false,
       "totalAmount": 25,
@@ -628,7 +815,7 @@
       "lastDonation": "2026-12-03T19:13:20.593Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Abenezer Tefera",
       "isAnonymous": false,
       "totalAmount": 25,
@@ -637,21 +824,54 @@
       "count": 1,
       "latestNote": "",
       "lastDonation": "2026-12-03T18:59:51.894Z"
+    },
+    {
+      "rank": 8,
+      "name": "Nate prime back",
+      "isAnonymous": false,
+      "totalAmount": 5,
+      "formattedAmount": "5",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T20:55:51.678Z"
+    },
+    {
+      "rank": 9,
+      "name": "Eyerusalem Girma",
+      "isAnonymous": false,
+      "totalAmount": 2,
+      "formattedAmount": "2",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T20:59:43.133Z"
+    },
+    {
+      "rank": 10,
+      "name": "RAIZO",
+      "isAnonymous": false,
+      "totalAmount": 1,
+      "formattedAmount": "1",
+      "currency": "ETB",
+      "count": 1,
+      "latestNote": "",
+      "lastDonation": "2026-12-04T20:58:03.900Z"
     }
   ],
   "paypal": [],
   "stats": {
     "dailyTotalEtb": 0,
-    "weeklyTotalEtb": 9525,
-    "alltimeTotalEtb": 17417,
-    "totalEtb": 17417,
+    "weeklyTotalEtb": 10033,
+    "alltimeTotalEtb": 17925,
+    "totalEtb": 17925,
     "totalUsd": 0,
     "dailyDonorCount": 0,
-    "weeklyDonorCount": 6,
-    "alltimeDonorCount": 18,
-    "donorCountEtb": 18,
+    "weeklyDonorCount": 10,
+    "alltimeDonorCount": 22,
+    "donorCountEtb": 22,
     "donorCountUsd": 0,
-    "genuineTxCount": 31
+    "genuineTxCount": 35
   },
-  "timestamp": "2026-12-04T16:21:51.739Z"
+  "timestamp": "2026-12-05T17:33:04.143Z"
 }

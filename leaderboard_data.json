@@ -14,9 +14,9 @@
       "totalEtb": 0,
       "donorCount": 0,
       "txCount": 0,
-      "periodStartMs": 1796850000000,
-      "nextResetMs": 1796936400000,
-      "dateKey": "2026-12-10"
+      "periodStartMs": 1796936400000,
+      "nextResetMs": 1797022800000,
+      "dateKey": "2026-12-11"
     },
     "weekly": {
       "items": [
@@ -24,12 +24,12 @@
           "rank": 1,
           "name": "Abdi Teshome",
           "isAnonymous": false,
-          "totalAmount": 3400,
-          "formattedAmount": "3,400",
+          "totalAmount": 4400,
+          "formattedAmount": "4,400",
           "currency": "ETB",
-          "count": 2,
+          "count": 3,
           "latestNote": "",
-          "lastDonation": "2026-12-08T19:03:20.679Z"
+          "lastDonation": "2026-12-10T17:29:08.503Z"
         },
         {
           "rank": 2,
@@ -186,9 +186,9 @@
           "lastDonation": "2026-12-07T17:50:17.043Z"
         }
       ],
-      "totalEtb": 7652.26,
+      "totalEtb": 8652.26,
       "donorCount": 15,
-      "txCount": 23,
+      "txCount": 24,
       "periodStartMs": 1796590800000,
       "autoPeriodStartMs": 1796590800000,
       "nextResetMs": 1797195600000,
@@ -201,12 +201,12 @@
           "rank": 1,
           "name": "Abdi Teshome",
           "isAnonymous": false,
-          "totalAmount": 11400,
-          "formattedAmount": "11,400",
+          "totalAmount": 12400,
+          "formattedAmount": "12,400",
           "currency": "ETB",
-          "count": 4,
+          "count": 5,
           "latestNote": "",
-          "lastDonation": "2026-12-08T19:03:20.679Z"
+          "lastDonation": "2026-12-10T17:29:08.503Z"
         },
         {
           "rank": 2,
@@ -583,9 +583,9 @@
           "lastDonation": "2026-12-04T20:58:03.900Z"
         }
       ],
-      "totalEtb": 25677.26,
+      "totalEtb": 26677.26,
       "donorCount": 35,
-      "txCount": 59
+      "txCount": 60
     }
   },
   "daily": [],
@@ -594,12 +594,12 @@
       "rank": 1,
       "name": "Abdi Teshome",
       "isAnonymous": false,
-      "totalAmount": 3400,
-      "formattedAmount": "3,400",
+      "totalAmount": 4400,
+      "formattedAmount": "4,400",
       "currency": "ETB",
-      "count": 2,
+      "count": 3,
       "latestNote": "",
-      "lastDonation": "2026-12-08T19:03:20.679Z"
+      "lastDonation": "2026-12-10T17:29:08.503Z"
     },
     {
       "rank": 2,
@@ -761,12 +761,12 @@
       "rank": 1,
       "name": "Abdi Teshome",
       "isAnonymous": false,
-      "totalAmount": 11400,
-      "formattedAmount": "11,400",
+      "totalAmount": 12400,
+      "formattedAmount": "12,400",
       "currency": "ETB",
-      "count": 4,
+      "count": 5,
       "latestNote": "",
-      "lastDonation": "2026-12-08T19:03:20.679Z"
+      "lastDonation": "2026-12-10T17:29:08.503Z"
     },
     {
       "rank": 2,
@@ -1148,12 +1148,12 @@
       "rank": 1,
       "name": "Abdi Teshome",
       "isAnonymous": false,
-      "totalAmount": 3400,
-      "formattedAmount": "3,400",
+      "totalAmount": 4400,
+      "formattedAmount": "4,400",
       "currency": "ETB",
-      "count": 2,
+      "count": 3,
       "latestNote": "",
-      "lastDonation": "2026-12-08T19:03:20.679Z"
+      "lastDonation": "2026-12-10T17:29:08.503Z"
     },
     {
       "rank": 2,
@@ -1313,16 +1313,16 @@
   "paypal": [],
   "stats": {
     "dailyTotalEtb": 0,
-    "weeklyTotalEtb": 7652.26,
-    "alltimeTotalEtb": 25677.26,
-    "totalEtb": 25677.26,
+    "weeklyTotalEtb": 8652.26,
+    "alltimeTotalEtb": 26677.26,
+    "totalEtb": 26677.26,
     "totalUsd": 0,
     "dailyDonorCount": 0,
     "weeklyDonorCount": 15,
     "alltimeDonorCount": 35,
     "donorCountEtb": 35,
     "donorCountUsd": 0,
-    "genuineTxCount": 59
+    "genuineTxCount": 60
   },
-  "timestamp": "2026-12-10T16:41:02.229Z"
+  "timestamp": "2026-12-11T16:27:45.677Z"
 }
